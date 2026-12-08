@@ -1,0 +1,4 @@
+# Colab already has torch, torchvision, opencv, numpy, pandas, scikit-learn, scipy, matplotlib
+transformers>=4.40
+catboost>=1.2
+tabulate
