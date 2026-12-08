@@ -1,0 +1,1 @@
+# ADIP-Project---SHREC-2022
